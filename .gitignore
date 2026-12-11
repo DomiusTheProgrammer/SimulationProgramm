@@ -1,0 +1,13 @@
+#Directories to ignore
+build/
+bin/
+
+#Files to ignore
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
