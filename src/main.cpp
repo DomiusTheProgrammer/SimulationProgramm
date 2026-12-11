@@ -7,15 +7,15 @@ int main() {
   rlImGuiSetup(true);
   SetTargetFPS(60);
 
+#pragma region ImGui Setup
   ImGuiIO &io = ImGui::GetIO();
-  io.ConfigFlags |=
-      ImGuiConfigFlags_NavEnableKeyboard; // Enable Keyboard Controls
-  io.Fonts->AddFontDefault();
-  io.FontGlobalScale = 1.2f;
-  ImGui::StyleColorsDark();
-  ImGui::GetStyle().ScaleAllSizes(io.FontGlobalScale);
+  io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;
+  io.FontGlobalScale = 1.4f; // Größere Schrift
+#pragma endregion
 
-  // Styles
+  ImGui::StyleColorsDark();
+
+#pragma region Style Settings
   ImGuiStyle &style = ImGui::GetStyle();
   style.WindowRounding = 10.0f;
   style.FrameRounding = 6.0f;
@@ -26,9 +26,19 @@ int main() {
   style.ItemSpacing = ImVec2(10.0f, 7.0f);
   style.WindowBorderSize = 0.0f;
   style.FrameBorderSize = 0.0f;
+#pragma endregion
 
-  // Scale all ImGui sizes according to the global scale
-  ImGui::GetStyle().ScaleAllSizes(io.FontGlobalScale);
+#pragma region Colors and Accents
+  const ImVec4 accent = ImVec4(0.24f, 0.50f, 0.95f, 1.0f);
+  style.Colors[ImGuiCol_WindowBg] = ImVec4(0.08f, 0.09f, 0.12f, 1.0f);
+  style.Colors[ImGuiCol_Header] = ImVec4(0.18f, 0.32f, 0.53f, 1.0f);
+  style.Colors[ImGuiCol_HeaderHovered] = accent;
+  style.Colors[ImGuiCol_Button] = ImVec4(0.18f, 0.32f, 0.53f, 1.0f);
+  style.Colors[ImGuiCol_ButtonHovered] = accent;
+  style.Colors[ImGuiCol_ButtonActive] = ImVec4(0.15f, 0.40f, 0.80f, 1.0f);
+  style.Colors[ImGuiCol_MenuBarBg] = ImVec4(0.06f, 0.07f, 0.09f, 1.0f);
+  style.Colors[ImGuiCol_PopupBg] = ImVec4(0.10f, 0.11f, 0.15f, 1.0f);
+#pragma endregion
 
   while (!WindowShouldClose()) {
     BeginDrawing();
