@@ -66,6 +66,7 @@ target_link_libraries(rlimgui_lib PUBLIC raylib)
 add_executable(SimulationProgram
     src/main.cpp
     src/physic.cpp
+    src/window.cpp
 )
 
 target_include_directories(SimulationProgram PRIVATE

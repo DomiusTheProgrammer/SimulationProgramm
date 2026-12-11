@@ -11,6 +11,7 @@ int main() {
 
     Window::BeginFrame();
     Window::Draw(physic);
+    Window::DrawMenu();
     Window::EndFrame();
   }
 
