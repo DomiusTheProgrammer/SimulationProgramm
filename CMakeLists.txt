@@ -65,6 +65,7 @@ target_link_libraries(rlimgui_lib PUBLIC raylib)
 # 5. Dein Executable konfigurieren
 add_executable(SimulationProgram
     src/main.cpp
+    src/physic.cpp
 )
 
 target_include_directories(SimulationProgram PRIVATE
