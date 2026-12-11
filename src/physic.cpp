@@ -35,7 +35,7 @@ float Physic::GetDrag() const { return drag_; }
 void Physic::Reset() {
   position_ = Vec2{400.0f, 300.0f};
   velocity_ = Vec2{0.0f, 0.0f};
-  force_ = Vec2{0.0f, 0.0f};
+  force_ = Vec2{0, 0};
   gravity_ = Vec2{0.0f, 9.81f};
   mass_ = 1.0f;
   friction_ = 0.0f;

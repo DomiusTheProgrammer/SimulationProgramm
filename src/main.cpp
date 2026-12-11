@@ -8,10 +8,8 @@ int main() {
 
   while (!Window::ShouldClose()) {
     physic.Update(GetFrameTime());
-
     Window::BeginFrame();
     Window::Draw(physic);
-    Window::DrawMenu();
     Window::EndFrame();
   }
 
