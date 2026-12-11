@@ -6,11 +6,16 @@
 #include <window.hpp>
 
 namespace Window {
+// Dark mode flag and window title for the simulation program.
 bool isDarkMode = true;
 std::string windowTitle;
 std::string darkModeText = "Light Mode";
 bool showAboutWindow = false;
 
+// Window and ImGui management for the simulation program.
+// A const char* stores the memory address of the first character of a
+// string literal. The string itself resides in memory as a constant character
+// array; these pointers can change the address, but not the text.
 constexpr const char *ProjectName = "Simulation Program";
 constexpr const char *ProjectVersion = "1.0.0";
 constexpr const char *CopyrightText = "Copyright (c) 2025";
